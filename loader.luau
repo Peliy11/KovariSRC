@@ -2,7 +2,7 @@ local Config = {
 	Name = "Kovari",
 	Folder = "Kovari",
 
-	FreeUrl = "https://raw.githubusercontent.com/Peliy11/KovariSRC/refs/heads/main/games/",
+	FreeUrl = "https://raw.githubusercontent.com/Peliy11/KovariSRC/refs/heads/main/gamesOBF/",
 
 	PremiumUrl = nil,
 
@@ -14,11 +14,11 @@ local Config = {
 
 -- [game.GameId (universe ID, not place ID)] = script file name in FreeUrl
 local Games = {
-	[111958650] = "K_arsesnal.luau", -- Arsenal
+	[111958650] = "Obf_arsenal.luau", -- Arsenal
 	-- Remove the "--" at the start of a line once that file has code in it
-	-- [245662005] = "K_Jb.luau", -- Jailbreak
-	-- [3317771874] = "K_ps99.luau", -- Pet Simulator 99
-	-- [6035872082] = "K_Rivals.luau", -- Rivals
+	-- [245662005] = "Obf_Jb.luau", -- Jailbreak
+	-- [3317771874] = "Obf_ps99.luau", -- Pet Simulator 99
+	-- [6035872082] = "Obf_Rivals.luau", -- Rivals
 }
 
 local KeyErrors = {
